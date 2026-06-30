@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "category": "fun",
+      "text": "If you could have dinner with anyone, dead or alive, who would it be?"
+    },
+    {
+      "id": 4,
+      "category": "party",
+      "text": "What is your go-to karaoke song?"
+    },
+    {
+      "id": 5,
+      "category": "party",
+      "text": "Would you rather fight one horse-sized duck or 100 duck-sized horses?"
+    },
+    {
+      "id": 6,
+      "category": "deep",
+      "text": "What's the best advice you've ever received, and from whom?"
+    },
+    {
+      "id": 7,
+      "category": "party",
+      "text": "What superpower would you choose for a day?"
+    },
+    {
+      "id": 8,
+      "category": "party",
+      "text": "What superpower would you choose for a day?"
+    }
+  ]
+}

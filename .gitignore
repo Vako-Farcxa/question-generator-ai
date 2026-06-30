@@ -1,0 +1,15 @@
+checkpoints.sqlite
+notebook_checkpoints.sqlite
+test.sqlite
+test2.sqlite
+test_fix.sqlite
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+agent_graph.png
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+test_out.txt
+test_err.txt
